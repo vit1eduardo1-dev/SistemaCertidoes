@@ -1,0 +1,70 @@
+[
+    {
+        "nome": "Usuario Teste",
+        "email": "teste@email.com",
+        "inicio_teste": "2026-11-13T21:13:39.951158",
+        "fim_teste": "2026-11-14T00:13:39.951158",
+        "plano": "teste",
+        "certidoes_utilizadas": 0,
+        "limite_certidoes": 10,
+        "perfis": [
+            {
+                "id": "d1564172-c8a8-4568-896e-4a8255494fde",
+                "nome": "Administrador",
+                "senha_hash": "35aee07ffb3807978551c96e6c8c6bc0:bc5fc0a82e75dd89fb96d048e764fd9b81691a54a4cd79988e1188cd224198a4",
+                "tipo": "administrador",
+                "bloqueado": false
+            }
+        ],
+        "tipo_conta": "empresa"
+    },
+    {
+        "nome": "Usuario Teste",
+        "email": "teste2@email.com",
+        "inicio_teste": "2026-11-13T21:22:13.613234",
+        "fim_teste": "2026-11-14T00:22:13.613234",
+        "plano": "teste",
+        "certidoes_utilizadas": 0,
+        "limite_certidoes": 10,
+        "perfis": [
+            {
+                "id": "68b7bd84-acc9-4972-8176-b70aefd506c1",
+                "nome": "Administrador",
+                "senha_hash": "401d572b46785b744a5ec37e44ee04ae:d3923ce1c228c4470c1d43f80de2b315746d94bb3f1c3d8ca9b70e5443382a10",
+                "tipo": "administrador",
+                "bloqueado": false
+            }
+        ],
+        "tipo_conta": "empresa"
+    },
+    {
+        "tipo_conta": "empresa",
+        "nome": "empresavitor",
+        "email": "vitorteste@gmail.com",
+        "certidoes_utilizadas": 0,
+        "perfis": [
+            {
+                "id": "3d1866ff-c574-44a4-a580-f421826bf64d",
+                "nome": "Administrador",
+                "senha_hash": "a5530e26ace499e43c23c3d8581df650:786eaad8d3361564f8ad3383ba0d60c733ccf985bfbb0b270c3c8846738ebb9a",
+                "tipo": "administrador",
+                "bloqueado": false
+            }
+        ]
+    },
+    {
+        "tipo_conta": "empresa",
+        "nome": "empresavitor",
+        "email": "vit1eduardo1@gmail.com",
+        "certidoes_utilizadas": 0,
+        "perfis": [
+            {
+                "id": "53187c1e-ab1f-4727-bce1-6041f742fb42",
+                "nome": "Administrador",
+                "senha_hash": "6be9a3608636d3061149c3ab46709cc5:d320ef37f31f10ef495412dca236ff7282f7a8f3b8c3a7767a20791f2964d29e",
+                "tipo": "administrador",
+                "bloqueado": false
+            }
+        ]
+    }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+sessao.json
+licencas.json
+dados.json
+backups/
+documentos_pdf/

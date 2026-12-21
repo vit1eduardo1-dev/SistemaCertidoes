@@ -1,0 +1,16 @@
+{
+    "empresas": [
+        {
+            "tipo": "PF",
+            "nome": "vitor eduardo dos santos souza",
+            "cpf": "075.780.015-74",
+            "nascimento": "28/02/2004"
+        },
+        {
+            "tipo": "PJ",
+            "nome": "CONTATU'S ASSESSORIA CONTABIL E PERICIAS LTDA",
+            "cnpj": "14.008.801/0001-08"
+        }
+    ],
+    "certidoes": []
+}

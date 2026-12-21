@@ -1,0 +1,5 @@
+PySide6
+pypdf
+openpyxl
+python-docx
+playwright
